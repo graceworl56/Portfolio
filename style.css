@@ -1,0 +1,279 @@
+/* Global styling */
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    /* to arrange width and height paadding also included */
+     font-family: "Satisfy", cursive;
+     
+}
+/*  container styling */
+#container{
+    width: 100%;
+    height: 100vh; /*  height of view  */
+    position: relative;  /* elements should be according to container */
+}
+/* container item->navigation bar styling */
+nav{
+    display: flex;
+    align-items: center;
+    margin-left: 40px;  /* to shift the logo little bit left ? */
+    justify-content: space-between;
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    /* ? */
+}
+.list-items{
+    list-style: none;/* to remove the default list style */
+    margin: 0px 20px;/* to give space between the list items */
+    display: inline;/* to display the list items in a single line */
+}
+.links{
+    text-decoration: none; /* to remove the underline from the links */
+    color: black;/* to change the color of the links */
+    font-size: 15px;/* to increase the font size of the links */
+    font-weight: 700;     
+    /* ? */
+}
+.links:hover{
+    color: rgb(228, 191, 89);
+    /* to change the color of the links on hover */
+    text-decoration: underline;
+
+}
+/* Styling the Home container */
+.homeContents{
+    
+    margin: 13% 0px 0px 8%;
+   
+    
+}
+#username{
+    font-size: 50px;
+    /* to increase the font size of the username */
+    margin-bottom: 20px;
+        /* to change the color of the username */
+}
+#lname{
+    color: rgb(209, 192, 33);
+    /* to change the color of the last name */
+}
+#userDetails{
+    line-height: 1.2;
+}
+#download{
+    text-decoration: none;
+    /* to remove the underline from the download button */
+    color: white;
+    /* to change the color of the download button */
+    background-color: black;
+    /* to change the background color of the download button */
+    padding: 10px;
+    /* to give padding to the download button */
+    border-radius: 10px;
+    /* to give rounded corners to the download button */
+    display: inline-block;
+    margin-top: 30px;
+}
+.homeImages{
+    position: absolute;
+    /* to position the images according to the container */
+    right: 30px;
+    bottom: 0px;
+    width: 45%;
+    height: 75%;
+}
+/* styling the image to get effect */
+.group1{
+    position: absolute;
+    height: 100%;
+    bottom: 0px;
+    left: 50%;  
+    /* we wont  give right bcoz right is  already given as 30px */
+    transform: translateX(-50%);
+    /* to center the image horizontally  and to nullify left 50%*/
+    transition: bottom 1s,left 2s;
+}
+.homeImages:hover #shape{
+    bottom: 80px;
+    /* to shift to top */
+}
+.homeImages:hover #girl{
+    left: 40%;
+    /*  to shift to left */
+}
+#about{
+    margin: 25% 8% 0px 8%;
+}
+.SectionHead{
+    text-align: center;
+}
+#mainhead{
+    font-size: 30px;;
+}
+.subHead{
+    font-size:20px;
+    color: sandybrown;
+}
+.aboutBody{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* fr unit for make adjusment automatically */
+    gap: 50px;
+    align-items: center;
+}
+.aboutImg>img{
+    width: 70%;
+
+}
+.aboutContent{
+    font-size: 15px;
+    justify-content: center;
+    
+}
+.information{
+    margin-top: 1.3rem;
+}
+.infoBox{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+.infoBox>span{
+    margin-left: 1rem;
+}
+#skill{
+    margin: 8% 8% 0px 8%;
+}
+.skillContent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    margin-top: 20px;
+    align-items: center;
+}
+.skillImage{
+    margin: 0;
+    width: 100%;
+}
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+    /* to position the bars according to the container */
+}
+.barHead,.barpercent{
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.baseBar{
+    background-color: black;
+    height: 0.5rem;
+    width: 100%;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+    /* to position the base bar at the bottom of the bars */
+}
+.htmlbar{
+    background-color: rgb(235, 116, 13);
+    width: 92%;
+}
+.cssbar{
+    background-color: rgb(235, 116, 13);
+    width: 90%;
+}
+.jsbar{
+    background-color: rgb(235, 116, 13);
+    width: 85%;
+}
+.reactbar{
+    background-color: rgb(235, 116, 13);
+    width: 80%;
+}
+
+#contact{
+    margin: 0px 8%;
+}
+.icon-collections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+    
+}
+.icon:hover
+{
+    background-image: linear-gradient(to bottom right,white,rgb(121, 121, 16),rgb(192, 33, 33),rgb(33, 33, 117));
+}
+.brands{
+    color: black;
+    font-size: 30px;
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 3s;
+}
+/* animation  0% starting of animation, 100% is in end , to work shld give in hover*/
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+    }
+     20%{
+        transform: rotate(-30deg);
+    }
+     40%{
+        transform: rotate(30deg);
+    }
+     60%{
+        transform: rotate(-30deg);
+    }
+     80%{
+        transform: rotate(30deg);
+    }
+     100%{
+        transform: rotate(-30deg);
+    }
+
+}
+.footer{
+margin: 8%;
+}
+#copyright{
+text-align: center;
+font-weight: 600;
+}
+.uparrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+    /* to make it little bit top */
+}
+html{
+    scroll-behavior: smooth;
+}
+/* for getting smooth behaviour to the uparrow */
+::-webkit-scrollbar{
+    width: 10px;
+    border-radius: 10px;
+
+}
+::-webkit-scrollbar-thumb{
+    background-color: sandybrown;
+    border-radius: 10px;
+}
+/* to style scroll bar thumb */
+
